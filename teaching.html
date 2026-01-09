@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI เพื่อการเรียนการสอน - GenAI Edu</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .content-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(236, 72, 153, 0.15), transparent 70%);
+        }
+
+        .content-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 5% 5rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            display: block;
+            /* Ensure it works for anchor tags */
+            text-decoration: none;
+            /* Remove underline for links */
+            color: inherit;
+            /* Inherit text color */
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.6), rgba(15, 23, 42, 0.8));
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--glass-border);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .feature-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">GenAI<span class="highlight">.Edu</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="history.html">ประวัติ AI</a></li>
+            <li><a href="teaching.html" class="active">AI เพื่อการสอน</a></li>
+            <li><a href="classroom_tools.html">เครื่องมือ</a></li>
+            <li><a href="infographics.html">อินโฟกราฟิก</a></li>
+            <li><a href="lesson_plans.html">แผนการสอน</a></li>
+            <li><a href="image_creation.html">สร้างภาพ AI</a></li>
+            <li><a href="quiz.html" class="btn-quiz">แบบทดสอบ</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="content-header">
+        <h1 class="gradient-text">AI เพื่อการเรียนการสอน</h1>
+        <p style="color: #cbd5e1; margin-top: 1rem;">ยกระดับคุณภาพการศึกษาด้วยเทคโนโลยีปัญญาประดิษฐ์</p>
+    </header>
+
+    <main class="content-container">
+        <div class="feature-grid">
+            <a href="https://breakthroughprovidence.org/education/personalized-learning-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%A3%E0%B8%87%E0%B8%95%E0%B8%B2/"
+                target="_blank" class="feature-card">
+                <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+                <h3>Personalized Learning</h3>
+                <p>ปรับการเรียนรู้ให้เหมาะสมกับผู้เรียนแต่ละคน AI
+                    สามารถวิเคราะห์จุดแข็งจุดอ่อนและแนะนำเนื้อหาที่สอดคล้องกับความสามารถของผู้เรียน (Adaptive Learning)
+                </p>
+            </a>
+
+            <a href="https://designclass.org/docs/%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%AA%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B0/"
+                target="_blank" class="feature-card">
+                <div class="feature-icon"><i class="fas fa-robot"></i></div>
+                <h3>Intelligent Tutoring</h3>
+                <p>ระบบติวเตอร์อัจฉริยะที่พร้อมตอบคำถามและให้คำแนะนำผู้เรียนตลอด 24 ชั่วโมง
+                    ช่วยลดช่องว่างในการเข้าถึงความช่วยเหลือทางวิชาการ</p>
+            </a>
+
+            <a href="https://knowledgeportal.okmd.or.th/valuechain/66c6ea05b360c" target="_blank" class="feature-card">
+                <div class="feature-icon"><i class="fas fa-tasks"></i></div>
+                <h3>Automated Assessment</h3>
+                <p>ช่วยครูตรวจข้อสอบและประเมินผลงานเบื้องต้น
+                    ลดภาระงานเอกสารเพื่อให้ครูมีเวลาโฟกัสกับการดูแลผู้เรียนและการจัดการเรียนรู้เชิงลึกมากขึ้น</p>
+            </a>
+
+            <a href="https://mooc.buu.ac.th/courses/course-v1:BUU+HUSO010+2023/about" target="_blank"
+                class="feature-card">
+                <div class="feature-icon"><i class="fas fa-file-alt"></i></div>
+                <h3>Content Creation</h3>
+                <p>ช่วยสร้างสื่อการสอน แบบฝึกหัด และสรุปเนื้อหาบทเรียนได้อย่างรวดเร็ว ด้วยความสามารถของ Generative AI
+                    ที่สร้างข้อความและรูปภาพได้ทันที</p>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <div style="margin-bottom: 1.5rem;">
+            <a href="index.html" class="btn btn-secondary">
+                <i class="fas fa-home"></i> กลับสู่หน้าหลัก
+            </a>
+        </div>
+        <p>&copy; 2024 GenAI Edu.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

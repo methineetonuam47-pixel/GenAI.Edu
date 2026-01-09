@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบหลังเรียน 40 ข้อ - GenAI Edu</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .quiz-container {
+            max-width: 800px;
+            margin: 8rem auto 4rem;
+            padding: 2rem;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            min-height: 50vh;
+        }
+
+        .question-header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 1rem;
+        }
+
+        .question-text {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .options-grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .option-btn {
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid var(--glass-border);
+            padding: 1rem;
+            border-radius: 10px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: var(--text-color);
+            font-family: 'Sarabun', sans-serif;
+            font-size: 1rem;
+        }
+
+        .option-btn:hover {
+            background: rgba(99, 102, 241, 0.2);
+            border-color: var(--primary-color);
+        }
+
+        .option-btn.selected {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .result-screen {
+            text-align: center;
+            display: none;
+        }
+
+        .score-display {
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin: 2rem 0;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin-top: 1rem;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--primary-color);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="glass-nav">
+        <div class="logo">GenAI<span class="highlight">.Edu</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="history.html">ประวัติ AI</a></li>
+            <li><a href="teaching.html">AI เพื่อการสอน</a></li>
+            <li><a href="classroom_tools.html">เครื่องมือ</a></li>
+            <li><a href="infographics.html">อินโฟกราฟิก</a></li>
+            <li><a href="lesson_plans.html">แผนการสอน</a></li>
+            <li><a href="image_creation.html">สร้างภาพ AI</a></li>
+            <li><a href="quiz.html" class="active btn-quiz">แบบทดสอบ</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <main>
+        <div class="quiz-container">
+            <div id="quiz-screen">
+                <div class="question-header">
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>Question <span id="current-question-num">1</span>/40</span>
+                        <span id="timer"></span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="question-text" id="question-text">
+                    Loading questions...
+                </div>
+
+                <div class="options-grid" id="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+
+                <div class="controls">
+                    <button class="btn btn-secondary" id="prev-btn" style="visibility: hidden;">ก่อนหน้า</button>
+                    <button class="btn btn-primary" id="next-btn">ถัดไป</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="result-screen">
+                <h2 class="gradient-text">สรุปผลการทดสอบ</h2>
+                <div class="score-display">
+                    <span id="final-score">0</span> / 40
+                </div>
+                <p id="feedback-text">ยอดเยี่ยม! คุณมีความรู้เรื่อง AI เป็นอย่างดี</p>
+                <div style="margin-top: 2rem;">
+                    <a href="quiz.html" class="btn btn-secondary">ทำแบบทดสอบอีกครั้ง</a>
+                    <a href="index.html" class="btn btn-primary">กลับสู่หน้าหลัก</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="text-align: center; padding: 2rem; border-top: 1px solid var(--glass-border); color: #64748b; margin-top: 4rem;">
+        <div style="margin-bottom: 1.5rem;">
+            <a href="index.html" class="btn btn-secondary">
+                <i class="fas fa-home"></i> กลับสู่หน้าหลัก
+            </a>
+        </div>
+        <p>&copy; 2024 GenAI Edu.</p>
+    </footer>
+
+    <script src="js/quiz_data.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>

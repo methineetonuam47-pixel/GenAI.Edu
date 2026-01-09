@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เครื่องมือสร้างห้องเรียน AI - GenAI Edu</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .content-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(139, 92, 246, 0.15), transparent 70%);
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 5% 5rem;
+        }
+
+        .tool-item {
+            display: flex;
+            align-items: center;
+            background: rgba(30, 41, 59, 0.4);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+            text-decoration: none;
+            /* Hidden link */
+            color: inherit;
+            /* Hidden link */
+        }
+
+        .tool-item:hover {
+            transform: translateX(10px);
+            background: rgba(30, 41, 59, 0.7);
+            border-color: var(--secondary-color);
+        }
+
+        .tool-img {
+            width: 80px;
+            height: 80px;
+            background: var(--bg-color);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-right: 2rem;
+            flex-shrink: 0;
+        }
+
+        .tool-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tool-content p {
+            color: #cbd5e1;
+            margin-bottom: 1rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(139, 92, 246, 0.2);
+            color: var(--secondary-color);
+            padding: 0.2rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-3"></div>
+        <div class="globe globe-1"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">GenAI<span class="highlight">.Edu</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="history.html">ประวัติ AI</a></li>
+            <li><a href="teaching.html">AI เพื่อการสอน</a></li>
+            <li><a href="classroom_tools.html" class="active">เครื่องมือ</a></li>
+            <li><a href="infographics.html">อินโฟกราฟิก</a></li>
+            <li><a href="lesson_plans.html">แผนการสอน</a></li>
+            <li><a href="image_creation.html">สร้างภาพ AI</a></li>
+            <li><a href="quiz.html" class="btn-quiz">แบบทดสอบ</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="content-header">
+        <h1 class="gradient-text">เครื่องมือสร้างห้องเรียนด้วย AI</h1>
+        <p style="color: #cbd5e1; margin-top: 1rem;">เปลี่ยนห้องเรียนธรรมดาให้เป็น Interactive Classroom ด้วยพลัง AI</p>
+    </header>
+
+    <main class="content-container">
+        <a href="https://www.magicschool.ai/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-magic"></i></div>
+            <div class="tool-content">
+                <h3>MagicSchool.ai</h3>
+                <p>แพลตฟอร์มครบวงจรสำหรับครู ช่วยเขียนแผนการสอน สร้างรูบริก ออกแบบกิจกรรม
+                    และสร้างสื่อการสอนได้ในไม่กี่คลิก ถูกออกแบบมาเพื่อครูโดยเฉพาะ</p>
+                <span class="tag">Teacher Assistant</span>
+            </div>
+        </a>
+
+        <a href="https://curipod.com/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-chalkboard"></i></div>
+            <div class="tool-content">
+                <h3>Curipod</h3>
+                <p>เปลี่ยนสไลด์นำเสนอธรรมดาให้เป็นบทเรียนโต้ตอบ (Interactive Lesson) สร้างโพล คำถามปลายเปิด
+                    และกิจกรรมวาดเขียนให้ผู้เรียนมีส่วนร่วมได้ทันทีด้วย AI</p>
+                <span class="tag">Interactive Presentation</span>
+            </div>
+        </a>
+
+        <a href="https://classpoint.io/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-question-circle"></i></div>
+            <div class="tool-content">
+                <h3>ClassPoint AI</h3>
+                <p>สร้างคำถามจากสไลด์ PowerPoint โดยอัตโนมัติ เพียงกดปุ่ม AI
+                    จะอ่านเนื้อหาในสไลด์และสร้างเป็นควิซเพื่อทดสอบความเข้าใจผู้เรียนได้ทันที</p>
+                <span class="tag">Assessment</span>
+            </div>
+        </a>
+
+        <a href="https://www.character.ai/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-comments"></i></div>
+            <div class="tool-content">
+                <h3>Hello History / Character.ai</h3>
+                <p>จำลองบุคคลสำคัญในประวัติศาสตร์ให้นักเรียนได้พูดคุยโต้ตอบเสมือนจริง
+                    สร้างประสบการณ์การเรียนรู้ที่ตื่นเต้นและน่าจดจำ</p>
+                <span class="tag">Simulation</span>
+            </div>
+        </a>
+
+        <a href="https://www.eduaide.ai/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-briefcase"></i></div>
+            <div class="tool-content">
+                <h3>Eduaide.ai</h3>
+                <p>ผู้ช่วยสอนอัจฉริยะแบบ All-in-one ช่วยสร้างวัตถุประสงค์การเรียนรู้ ออกแบบกิจกรรม
+                    และสร้างสื่อการสอนที่หลากหลายครอบคลุมทุกระดับชั้น</p>
+                <span class="tag">Teaching Assistant</span>
+            </div>
+        </a>
+
+        <a href="https://web.diffit.me/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-layer-group"></i></div>
+            <div class="tool-content">
+                <h3>Diffit</h3>
+                <p>ช่วยปรับระดับเนื้อหาบทความหรือวิดีโอให้เหมาะสมกับความสามารถในการอ่านของนักเรียน
+                    พร้อมสร้างสรุปและคำถามเช็คความเข้าใจอัตโนมัติ</p>
+                <span class="tag">Content Adaptation</span>
+            </div>
+        </a>
+
+        <a href="https://quizizz.com/" target="_blank" class="tool-item">
+            <div class="tool-img"><i class="fas fa-gamepad"></i></div>
+            <div class="tool-content">
+                <h3>Quizizz AI</h3>
+                <p>เปลี่ยนไฟล์ PDF หรือวิดีโอ YouTube ให้เป็นควิซคำถามที่สนุกสนานในรูปแบบเกม
+                    ช่วยกระตุ้นการเรียนรู้และตรวจสอบความเข้าใจได้ทันที</p>
+                <span class="tag">Gamification / Assessment</span>
+            </div>
+        </a>
+    </main>
+
+    <footer>
+        <div style="margin-bottom: 1.5rem;">
+            <a href="index.html" class="btn btn-secondary">
+                <i class="fas fa-home"></i> กลับสู่หน้าหลัก
+            </a>
+        </div>
+        <p>&copy; 2024 GenAI Edu.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

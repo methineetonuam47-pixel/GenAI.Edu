@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อินโฟกราฟิกกับ AI - GenAI Edu</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .content-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(16, 185, 129, 0.15), transparent 70%);
+            /* Greenish mostly */
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 5% 5rem;
+        }
+
+        .step-card {
+            display: block;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            padding: 2rem;
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+            background: rgba(30, 41, 59, 0.8);
+        }
+
+        .step-number {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 5rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.05);
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .step-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-2" style="background: #10b981;"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">GenAI<span class="highlight">.Edu</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="history.html">ประวัติ AI</a></li>
+            <li><a href="teaching.html">AI เพื่อการสอน</a></li>
+            <li><a href="classroom_tools.html">เครื่องมือ</a></li>
+            <li><a href="infographics.html" class="active">อินโฟกราฟิก</a></li>
+            <li><a href="lesson_plans.html">แผนการสอน</a></li>
+            <li><a href="image_creation.html">สร้างภาพ AI</a></li>
+            <li><a href="quiz.html" class="btn-quiz">แบบทดสอบ</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="content-header">
+        <h1 class="gradient-text">สร้างอินโฟกราฟิกด้วย AI</h1>
+        <p style="color: #cbd5e1; margin-top: 1rem;">เปลี่ยนข้อมูลที่ซับซ้อนให้เข้าใจง่ายด้วยพลังการออกแบบอัตโนมัติ</p>
+    </header>
+
+    <main class="content-container">
+        <a href="https://www.thaipbs.or.th/now/content/2843" target="_blank" class="step-card">
+            <div class="step-number">01</div>
+            <h3>สรุปข้อมูลด้วย AI Content Generator</h3>
+            <p>ก่อนออกแบบ ใช้ AI (เช่น ChatGPT) ช่วยย่อยข้อมูลมหาศาลให้เป็นหัวข้อสั้นๆ กระชับ และคัดเลือก Keywords
+                สำคัญที่ต้องมีในอินโฟกราฟิก</p>
+        </a>
+
+        <a href="https://www.jalearnmedia.com/blog/basic-layout-for-infographic/" target="_blank" class="step-card">
+            <div class="step-number">02</div>
+            <h3>เลือกโครงสร้าง (Layout Generation)</h3>
+            <p>ใช้เครื่องมืออย่าง Canva Magic Design หรือ Piktochart AI เพียงป้อนหัวข้อหรือวางเนื้อหา AI จะแนะนำ
+                Template และจัดวางองค์ประกอบให้อัตโนมัติ</p>
+        </a>
+
+        <a href="https://solutionsimpact.com/blog/ai-creates-imagesfromtext/" target="_blank" class="step-card">
+            <div class="step-number">03</div>
+            <h3>สร้างภาพประกอบ (Visualizing Concepts)</h3>
+            <p>หากไม่มีภาพประกอบที่ตรงใจ ใช้ Text-to-Image AI
+                สร้างไอคอนหรือกราฟิกที่สื่อความหมายเฉพาะเจาะจงกับเนื้อหาของคุณ</p>
+        </a>
+
+        <a href="https://www.admissionpremium.com/knowledge/news/8447" target="_blank" class="step-card">
+            <div class="step-number">04</div>
+            <h3>Dual Coding Theory</h3>
+            <p>หลักการคู่ขนานของสมอง: มนุษย์เรียนรู้ได้ดีขึ้นเมื่อได้รับข้อมูลผ่านทั้ง "ภาพ" และ "ข้อความ" พร้อมกัน AI
+                ช่วยให้เราสร้างสมดุลนี้ได้อย่างมืออาชีพ</p>
+        </a>
+    </main>
+
+    <footer>
+        <div style="margin-bottom: 1.5rem;">
+            <a href="index.html" class="btn btn-secondary">
+                <i class="fas fa-home"></i> กลับสู่หน้าหลัก
+            </a>
+        </div>
+        <p>&copy; 2024 GenAI Edu.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

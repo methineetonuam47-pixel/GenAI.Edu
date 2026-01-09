@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เขียนแผนการสอนด้วย AI - GenAI Edu</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .content-header {
+            padding: 8rem 5% 4rem;
+            text-align: center;
+            background: radial-gradient(circle at top, rgba(234, 179, 8, 0.15), transparent 70%);
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 5% 5rem;
+        }
+
+        .prompt-box {
+            background: #1e293b;
+            border-left: 4px solid var(--accent-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 12px 12px 0;
+            font-family: 'Consolas', monospace;
+            color: #d1d5db;
+        }
+
+        .link-card {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            background: rgba(30, 41, 59, 0.4);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+            margin-bottom: 3rem;
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+            background: rgba(30, 41, 59, 0.7);
+        }
+
+        .link-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+            color: white;
+        }
+
+        .link-card p {
+            color: #cbd5e1;
+            margin-bottom: 0;
+            line-height: 1.8;
+        }
+
+        .concept-section {
+            margin-bottom: 3rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1" style="left: 80%; top: 10%;"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">GenAI<span class="highlight">.Edu</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="history.html">ประวัติ AI</a></li>
+            <li><a href="teaching.html">AI เพื่อการสอน</a></li>
+            <li><a href="classroom_tools.html">เครื่องมือ</a></li>
+            <li><a href="infographics.html">อินโฟกราฟิก</a></li>
+            <li><a href="lesson_plans.html" class="active">แผนการสอน</a></li>
+            <li><a href="image_creation.html">สร้างภาพ AI</a></li>
+            <li><a href="quiz.html" class="btn-quiz">แบบทดสอบ</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="content-header">
+        <h1 class="gradient-text">เขียนแผนการสอนด้วย AI</h1>
+        <p style="color: #cbd5e1; margin-top: 1rem;">เปลี่ยนงานเอกสารที่น่าเบื่อให้เป็นเรื่องง่ายและสร้างสรรค์</p>
+    </header>
+
+    <main class="content-container">
+        <a href="https://blog.skooldio.com/how-to-use-ai-in-classroom/" target="_blank" class="link-card">
+            <h2>ทำไมต้องใช้ AI ช่วยเขียนแผน?</h2>
+            <p>การเขียนแผนการสอนเป็นงานที่ใช้เวลามาก แต่ด้วย LLMs (Large Language Models) เช่น ChatGPT หรือ Gemini
+                ครูสามารถร่างโครงร่างแผนการสอน วัตถุประสงค์การเรียนรู้ และกิจกรรมการสอนได้ในเวลาเพียงไม่กี่นาที
+                เพื่อนำไปปรับปรุงต่อยอดได้ทันที</p>
+        </a>
+
+        <a href="https://www.starfishlabz.com/blog/1714-%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-prompt-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%95%E0%B8%A3%E0%B8%87%E0%B9%83%E0%B8%88-ai-%E0%B9%80%E0%B8%84%E0%B8%A5-%E0%B8%94%E0%B8%A5-%E0%B8%9A%E0%B9%80%E0%B8%94-%E0%B8%94-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B9%E0%B9%89"
+            target="_blank" class="link-card">
+            <h2>เทคนิคการเขียน Prompt (สั่งงาน AI)</h2>
+            <p>เพื่อให้ได้ผลลัพธ์ที่ดีที่สุด ต้องระบุรายละเอียดให้ชัดเจน (Role, Task, Requirements)</p>
+
+            <div class="prompt-box">
+                "สวมบทบาทเป็นครูผู้เชี่ยวชาญด้านวิทยาศาสตร์ ช่วยเขียนแผนการสอนเรื่อง 'ระบบสุริยะ'
+                สำหรับนักเรียนชั้นประถมศึกษาปีที่ 4 ระยะเวลา 50 นาที โดยเน้นกิจกรรม Active Learning
+                และให้มีเกณฑ์การประเมินผลท้ายคาบด้วย"
+            </div>
+
+            <p style="margin-top: 1rem;">AI จะสร้างตารางกิจกรรม การนำเข้าสู่บทเรียน (Warm-up) ขั้นสอน
+                (Presentation/Practice) และขั้นสรุป
+                (Production/Wrap-up) มาให้โดยอัตโนมัติ</p>
+        </a>
+
+        <section class="concept-section">
+            <h2>เครื่องมือแนะนำ</h2>
+            <ul style="list-style: none; padding-left: 0;">
+                <li style="margin-bottom: 1rem;"><a href="https://www.magicschool.ai/" target="_blank"
+                        style="color: inherit; text-decoration: none;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-color);"></i> <strong>MagicSchool.ai:</strong>
+                        มีฟีเจอร์ Lesson Plan Generator โดยเฉพาะ</a></li>
+                <li style="margin-bottom: 1rem;"><a href="https://www.eduaide.ai/" target="_blank"
+                        style="color: inherit; text-decoration: none;"><i class="fas fa-check-circle"
+                            style="color: var(--primary-color);"></i> <strong>Eduaide.ai:</strong> ผู้ช่วย AI
+                        ที่ออกแบบมาเพื่อการศึกษาครบวงจร</a></li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle"
+                        style="color: var(--primary-color);"></i> <strong>ChatGPT / Gemini:</strong>
+                    ใช้งานฟรีและยืดหยุ่นสูงสำหรับการร่างไอเดีย</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div style="margin-bottom: 1.5rem;">
+            <a href="index.html" class="btn btn-secondary">
+                <i class="fas fa-home"></i> กลับสู่หน้าหลัก
+            </a>
+        </div>
+        <p>&copy; 2024 GenAI Edu.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
